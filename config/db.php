@@ -2,9 +2,9 @@
 
 return [
     'class' => 'yii\db\Connection',
-    'dsn' => 'mysql:host=localhost;dbname=porfolio',
-    'username' => 'portfolio',
-    'password' => '123456',
+    'dsn' => 'mysql:host=127.0.0.1;dbname=porfolio',
+    'username' => 'root',
+    'password' => '',
     'charset' => 'utf8',
 
     // Schema cache options (for production environment)
